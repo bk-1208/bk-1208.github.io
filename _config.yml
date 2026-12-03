@@ -19,7 +19,6 @@ timezone: Asia/Kolkata
 image: /assets/img/og-image.jpg
 
 permalink: /blog/:year/:month/:title/
-paginate: false
 
 plugins:
   - jekyll-feed
