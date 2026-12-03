@@ -118,3 +118,9 @@ section,section.wrap{margin:88px auto}
   .post-list a{grid-template-columns:1fr}
   .post-list__excerpt{grid-column:1}
 }
+
+/* soundcloud */
+.sc-embed{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--card);margin:20px 0 10px}
+.sc-embed iframe{display:block}
+.sc-credit{font-size:14px;margin:0}
+.sc-credit a{color:var(--muted)}

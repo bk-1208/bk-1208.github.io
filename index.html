@@ -9,7 +9,7 @@ title: Guitarist, Composer & Music Instructor
     <p class="hero__role">Guitarist / Composer / Music Instructor</p>
     <div class="hero__actions">
       <a class="btn btn--primary" href="#contact">Book / Lessons</a>
-      <a class="btn" href="{{ site.soundcloud }}" rel="noopener">Listen on SoundCloud</a>
+      <a class="btn" href="#listen">Listen</a>
     </div>
   </div>
   <img class="hero__img" src="{{ '/assets/img/hero-cutout.webp' | relative_url }}" alt="Bharath Krishna playing keyboard" width="1100" height="733">
@@ -85,12 +85,12 @@ title: Guitarist, Composer & Music Instructor
   </div>
 </section>
 
-<section class="wrap">
-  <a class="listen" href="{{ site.soundcloud }}" rel="noopener">
-    <span class="eyebrow">Listen</span>
-    <strong>Indian Music Portfolio</strong>
-    <span>Curated exclusively for dance presentations &amp; festivals →</span>
-  </a>
+<section id="listen" class="wrap">
+  <p class="eyebrow">Listen</p>
+  <h2 class="section-title">Indian Music Portfolio</h2>
+  <p class="muted">Curated exclusively for dance presentations &amp; festivals. Press play — it plays right here.</p>
+  {% include soundcloud.html url=site.soundcloud %}
+  <p class="sc-credit"><a href="{{ site.soundcloud }}" rel="noopener">Follow on SoundCloud →</a></p>
 </section>
 
 {% if site.posts.size > 0 %}

@@ -36,3 +36,12 @@ You can do this right in the GitHub web editor ("Add file → Create new file") 
 bundle install
 bundle exec jekyll serve
 ```
+
+## Embed SoundCloud in a post
+Paste this line anywhere in a post (use the track's or playlist's SoundCloud link):
+
+```
+{% include soundcloud.html url="https://soundcloud.com/bharath-krishna-507638727/track-name" %}
+```
+
+Add `height="166"` for a slim single-track player.
