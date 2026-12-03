@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  {% feed_meta %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎸</text></svg>">
+</head>
+<body>
+  <header class="nav">
+    <a class="nav__brand" href="{{ '/' | relative_url }}">Bharath&nbsp;Krishna</a>
+    <nav>
+      <a href="{{ '/#about' | relative_url }}">About</a>
+      <a href="{{ '/#work' | relative_url }}">Work</a>
+      <a href="{{ '/#gallery' | relative_url }}">Gallery</a>
+      <a href="{{ '/blog/' | relative_url }}">Blog</a>
+      <a href="{{ '/#contact' | relative_url }}" class="nav__cta">Contact</a>
+    </nav>
+  </header>
+
+  {{ content }}
+
+  <footer class="footer">
+    <p>© {{ 'now' | date: '%Y' }} {{ site.author }} · Musician · Sound · Visuals</p>
+    <p>
+      <a href="mailto:{{ site.email }}">Email</a> ·
+      <a href="https://instagram.com/{{ site.instagram }}" rel="noopener">Instagram</a> ·
+      <a href="{{ site.soundcloud }}" rel="noopener">SoundCloud</a> ·
+      <a href="{{ '/blog/feed.xml' | relative_url }}">RSS</a>
+    </p>
+  </footer>
+</body>
+</html>

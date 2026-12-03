@@ -1,0 +1,53 @@
+title: Bharath Krishna
+tagline: Guitarist / Composer / Music Instructor
+description: >-
+  Bharath Krishna is a lead guitarist, composer, music instructor and live sound
+  engineer rooted in Indian classical music. 15+ years performing, 200+ stages.
+author: Bharath Krishna
+email: bharath@tfacbe.com
+phone: "+91 82206 72589"
+instagram: eq.within
+soundcloud: https://soundcloud.com/bharath-krishna-507638727
+
+# If the repo is named <username>.github.io leave baseurl empty.
+# If it's any other name (e.g. "website"), set baseurl: "/website".
+url: ""
+baseurl: ""
+
+lang: en
+timezone: Asia/Kolkata
+image: /assets/img/og-image.jpg
+
+permalink: /blog/:year/:month/:title/
+paginate: false
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+feed:
+  path: blog/feed.xml
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+
+skills:
+  - Indian classical music
+  - Live sound
+  - Music teaching
+  - Composition
+  - Foley & sound design
+  - Visuals
+  - Streaming
+  - Event production
+  - Video editing
+  - Motion graphics
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { layout: default }

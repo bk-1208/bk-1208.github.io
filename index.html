@@ -1,0 +1,122 @@
+---
+layout: default
+title: Guitarist, Composer & Music Instructor
+---
+<section class="hero">
+  <div class="hero__text">
+    <p class="eyebrow">Musician · Sound · Visuals</p>
+    <h1 class="hero__name">Bharath<br>Krishna</h1>
+    <p class="hero__role">Guitarist / Composer / Music Instructor</p>
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="#contact">Book / Lessons</a>
+      <a class="btn" href="{{ site.soundcloud }}" rel="noopener">Listen on SoundCloud</a>
+    </div>
+  </div>
+  <img class="hero__img" src="{{ '/assets/img/hero-cutout.webp' | relative_url }}" alt="Bharath Krishna playing keyboard" width="1100" height="733">
+</section>
+
+<ul class="tags wrap">
+  <li class="tag tag--accent">Lead Guitarist</li>
+  <li class="tag">Multi-instrumentalist</li>
+  <li class="tag">Music Instructor</li>
+  <li class="tag">Live Sound Engineer</li>
+  <li class="tag">Video Editor &amp; Motion Graphic Designer</li>
+</ul>
+
+<section id="about" class="wrap about">
+  <div>
+    <p class="eyebrow">About</p>
+    <h2 class="section-title">About Bharath</h2>
+    <p>Bharath Krishna is a versatile musician whose roots are in Indian classical music. He is a freelance lead guitarist, with guitar as his primary instrument. He started composing and orchestrating at the age of 13, and over 15 years of performing he has played on more than 200 stages. His musical practice also includes sitar, tabla, keyboard and cajon.</p>
+    <p>Alongside performing, Bharath teaches guitar and keyboard through personalised syllabuses and one-to-one online lessons. He has more than 10 years of experience engineering live sound exclusively for Indian classical concerts.</p>
+    <p>Bharath grew up at the <strong>Temple of Fine Arts (TFA)</strong>, handling technical and backstage work from a young age, and time at TFA centres around the world taught him different areas of technical and musical knowledge. That grounding shapes his technical side today: he works across stage visuals, streaming and systems for events, and is a video editor and motion graphic designer by profession, bringing creative vision and technical expertise together.</p>
+  </div>
+  <dl class="stats">
+    <div><dt>15+</dt><dd>Years performing</dd></div>
+    <div><dt>200+</dt><dd>Stages played</dd></div>
+    <div><dt>10+</dt><dd>Years in live sound</dd></div>
+  </dl>
+</section>
+
+<section id="gallery" class="gallery-wrap">
+  <div class="wrap"><h2 class="section-title">Moments on stage <em>&amp;</em> behind the desk</h2></div>
+  <div class="gallery">
+    {% for i in (1..7) %}
+    <a href="{{ '/assets/img/stage-' | append: i | append: '.jpg' | relative_url }}" class="gallery__item g{{ i }}">
+      <img src="{{ '/assets/img/stage-' | append: i | append: '.jpg' | relative_url }}" alt="Bharath Krishna performing" loading="lazy">
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="work" class="wrap">
+  <p class="eyebrow">Experience</p>
+  <h2 class="section-title">What I do</h2>
+  <ol class="exp">
+    <li><span>01</span><h3>Lead Guitarist &amp; Multi-instrumentalist</h3><p>A freelance lead guitarist with 15 years on stage and 200+ performances, grounded in Indian classical music. He also plays sitar, tabla, keyboard and cajon.</p></li>
+    <li><span>02</span><h3>Music Instructor</h3><p>Teaches guitar and keyboard through one-to-one online lessons, with personalised syllabuses built around each student’s goals.</p></li>
+    <li><span>03</span><h3>Live Sound Engineer</h3><p>Over a decade engineering live sound exclusively for Indian classical concerts, pairing technical expertise with a musician’s ear.</p></li>
+    <li><span>04</span><h3>Film Composer &amp; Sound Designer</h3><p>Composing since 13, he created background scores, Foley and sound design for short films in college, winning Best Background Score at the AVTAR Film Festival, 2018.</p></li>
+    <li><span>05</span><h3>Event &amp; Technical Producer</h3><p>Hands-on experience across the events industry, handling stage visuals, streaming and technical systems.</p></li>
+    <li><span>06</span><h3>Video Editor &amp; Motion Graphic Designer</h3><p>Edits video and creates motion graphics professionally, working with leading corporate clients.</p></li>
+  </ol>
+</section>
+
+<section class="wrap two-col">
+  <div>
+    <p class="eyebrow">Education</p>
+    <div class="edu">
+      <h3>Bachelor’s in Visual Communication</h3>
+      <p>PSG College of Arts and Science · 2020</p>
+    </div>
+    <div class="edu">
+      <h3>Master of Business Administration in Tourism</h3>
+      <p>Bharathiyar University · Currently pursuing</p>
+    </div>
+    <p class="award">🏆 <strong>Best Background Score</strong> · AVTAR Film Festival, 2018</p>
+  </div>
+  <div>
+    <p class="eyebrow">Skillset</p>
+    <ul class="tags tags--plain">
+      {% for s in site.skills %}
+      <li class="tag">{{ s }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="wrap">
+  <a class="listen" href="{{ site.soundcloud }}" rel="noopener">
+    <span class="eyebrow">Listen</span>
+    <strong>Indian Music Portfolio</strong>
+    <span>Curated exclusively for dance presentations &amp; festivals →</span>
+  </a>
+</section>
+
+{% if site.posts.size > 0 %}
+<section class="wrap">
+  <p class="eyebrow">From the blog</p>
+  <h2 class="section-title">Latest notes</h2>
+  <ul class="post-list">
+    {% for post in site.posts limit:3 %}
+    <li><a href="{{ post.url | relative_url }}">
+      <span class="post-list__date">{{ post.date | date: "%d %b %Y" }}</span>
+      <span class="post-list__title">{{ post.title }}</span>
+    </a></li>
+    {% endfor %}
+  </ul>
+  <p><a class="btn" href="{{ '/blog/' | relative_url }}">All posts →</a></p>
+</section>
+{% endif %}
+
+<section id="contact" class="wrap contact">
+  <p class="eyebrow">Contact</p>
+  <h2 class="section-title">Let’s make music</h2>
+  <p>For performances, lessons, live sound or video work:</p>
+  <ul class="contact__list">
+    <li><a href="mailto:{{ site.email }}">✉ {{ site.email }}</a></li>
+    <li><a href="tel:{{ site.phone | remove: ' ' }}">☎ {{ site.phone }}</a></li>
+    <li><a href="https://instagram.com/{{ site.instagram }}" rel="noopener">◎ @{{ site.instagram }}</a></li>
+  </ul>
+  <a class="btn" href="{{ '/assets/Bharath_Krishna_Resume_2026.pdf' | relative_url }}" download>Download résumé (PDF)</a>
+</section>

@@ -1,0 +1,22 @@
+---
+layout: default
+title: Blog
+description: Notes on music, guitar, live sound and the craft behind the stage.
+---
+<section class="wrap blog">
+  <p class="eyebrow">Journal</p>
+  <h1 class="section-title">Notes from the stage <em>&amp;</em> the desk</h1>
+  <ul class="post-list">
+    {% for post in site.posts %}
+    <li>
+      <a href="{{ post.url | relative_url }}">
+        <span class="post-list__date">{{ post.date | date: "%d %b %Y" }}</span>
+        <span class="post-list__title">{{ post.title }}</span>
+        <span class="post-list__excerpt">{{ post.excerpt | strip_html | truncatewords: 28 }}</span>
+      </a>
+    </li>
+    {% else %}
+    <li class="muted">No posts yet — check back soon.</li>
+    {% endfor %}
+  </ul>
+</section>
