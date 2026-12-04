@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Saraswathi Hall – 2-page spread (draft)</title>
+<style>
+  /* ---------- Print geometry ----------
+     Trim per page : 210 x 280 mm   (spread 420 x 280)
+     Bleed         : 5 mm all sides  (document 430 x 290)
+     Safe margin   : 10 mm inside trim, 12 mm each side of the fold */
+  @font-face { font-family: "Marcellus SC"; src: url(fonts/marcellus-sc.woff2) format("woff2"); }
+  @font-face { font-family: "Marcellus";    src: url(fonts/marcellus.woff2) format("woff2"); }
+  @font-face { font-family: "Cormorant";    src: url(fonts/cormorant.woff2) format("woff2"); font-style: normal; }
+  @font-face { font-family: "Cormorant";    src: url(fonts/cormorant-italic.woff2) format("woff2"); font-style: italic; }
+
+  @page { size: 430mm 290mm; margin: 0; }
+  :root {
+    --maroon: #5b1a1e;
+    --maroon-deep: #3a0f12;
+    --ink: #1e0b0c;
+    --ivory: #eee4d3;
+    --ivory-dim: #cdbfa8;
+    --brass: #a8834f;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 430mm; height: 290mm; }
+  body { background: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+  .spread { position: relative; width: 430mm; height: 290mm; overflow: hidden; display: flex; }
+  /* each page box includes its outer bleed: left = 5+210, right = 210+5 */
+  .page { position: relative; width: 215mm; height: 290mm; overflow: hidden; }
+
+  /* ---------- Placeholder photo ---------- */
+  .ph {
+    position: absolute; background: #2b1416;
+    background-image:
+      linear-gradient(to top right, transparent calc(50% - .2mm), rgba(238,228,211,.18) 50%, transparent calc(50% + .2mm)),
+      linear-gradient(to bottom right, transparent calc(50% - .2mm), rgba(238,228,211,.18) 50%, transparent calc(50% + .2mm));
+    display: flex; align-items: center; justify-content: center;
+  }
+  .ph span {
+    font-family: "Marcellus SC"; font-size: 3.2mm; letter-spacing: .5mm; color: var(--ivory-dim);
+    background: #2b1416; padding: 1.2mm 3mm; border: .2mm solid rgba(238,228,211,.3);
+  }
+
+  /* ---------- LEFT PAGE ---------- */
+  .left { background: var(--ink); }
+  .left .hero { left: 0; top: 0; width: 215mm; height: 205mm; }
+  .left .band {
+    position: absolute; left: 0; top: 205mm; width: 215mm; height: 85mm;
+    background: var(--maroon-deep); border-top: .6mm solid var(--brass);
+    padding: 13mm 15mm 0 15mm; /* 15 = 5 bleed + 10 safe */
+    color: var(--ivory);
+  }
+  .eyebrow { font-family: "Marcellus SC"; font-size: 3.4mm; letter-spacing: 1.2mm; color: var(--brass); }
+  .left h1 {
+    font-family: "Marcellus SC"; font-weight: 400; font-size: 17mm; line-height: 1; letter-spacing: .6mm;
+    margin-top: 5mm;
+  }
+  .left .tag {
+    font-family: "Marcellus"; font-size: 5.2mm; color: var(--ivory-dim); margin-top: 5mm; letter-spacing: .15mm;
+  }
+  .left .open {
+    position: absolute; right: 22mm; top: 13mm; text-align: right;
+    font-family: "Marcellus SC"; font-size: 3.4mm; letter-spacing: 1mm; color: var(--ivory-dim);
+    border-left: .3mm solid var(--brass); padding-left: 5mm;
+  }
+  .left .open b { display: block; font-weight: 400; font-size: 7mm; color: var(--ivory); letter-spacing: .4mm; margin-top: 1mm; }
+
+  /* ---------- RIGHT PAGE ---------- */
+  .right { background: var(--maroon); color: var(--ivory); padding: 15mm 15mm 0 17mm; }
+  .right .intro {
+    font-family: "Marcellus"; font-size: 4.3mm; line-height: 1.55; color: var(--ivory); width: 150mm;
+  }
+  .rule { height: .3mm; background: var(--brass); opacity: .7; margin: 7mm 0; }
+
+  .figures { display: flex; }
+  .fig { flex: 1; padding-right: 4mm; }
+  .fig + .fig { border-left: .25mm solid rgba(238,228,211,.3); padding-left: 6mm; }
+  .fig .n { font-family: "Marcellus SC"; font-size: 12mm; line-height: 1; }
+  .fig .n small { font-size: 5.5mm; letter-spacing: .3mm; }
+  .fig .l { font-family: "Marcellus SC"; font-size: 3mm; letter-spacing: .8mm; color: var(--ivory-dim); margin-top: 2.5mm; }
+
+  .facilities { display: grid; grid-template-columns: 1fr 1fr; column-gap: 10mm; }
+  .facilities div {
+    font-family: "Marcellus"; font-size: 3.8mm; line-height: 1.3;
+    padding: 2.6mm 0; border-bottom: .2mm solid rgba(238,228,211,.22);
+  }
+  .facilities div::before { content: "—"; color: var(--brass); margin-right: 2.5mm; }
+
+  .strip { position: relative; height: 44mm; margin-top: 8mm; }
+  .strip .ph { top: 0; height: 44mm; }
+
+  .lower { position: relative; height: 44mm; margin-top: 7mm; }
+  .lower .plan { left: 0; top: 0; width: 115mm; height: 44mm; }
+  .ideal { position: absolute; left: 124mm; top: 0; font-family: "Marcellus"; font-size: 3.6mm; color: var(--ivory); line-height: 1.75; }
+  .ideal em { display: block; font-family: "Marcellus SC"; font-style: normal; font-size: 3mm; color: var(--brass); letter-spacing: .8mm; margin-bottom: 1.5mm; }
+  .ideal ul { list-style: none; }
+
+  .footer {
+    position: absolute; left: 0; bottom: 0; width: 215mm; height: 46mm;
+    background: var(--maroon-deep); border-top: .6mm solid var(--brass);
+    padding: 8mm 15mm 0 17mm; display: flex; gap: 8mm;
+  }
+  .footer .name { font-family: "Marcellus SC"; font-size: 6.5mm; letter-spacing: .4mm; }
+  .footer .addr { font-family: "Marcellus"; font-size: 3.5mm; line-height: 1.55; color: var(--ivory-dim); margin-top: 2mm; }
+  .footer .contact { font-family: "Marcellus"; font-size: 3.7mm; line-height: 1.6; margin-left: auto; text-align: right; }
+  .footer .contact span { color: var(--brass); font-family: "Marcellus SC"; font-size: 3mm; letter-spacing: .6mm; }
+  .qr {
+    width: 22mm; height: 22mm; border: .3mm dashed var(--ivory-dim);
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    font-family: "Marcellus SC"; font-size: 2.6mm; color: var(--ivory-dim); letter-spacing: .3mm;
+  }
+
+  /* ---------- Guides (preview only) ---------- */
+  .guides { display: none; position: absolute; inset: 0; pointer-events: none; }
+  body.show-guides .guides { display: block; }
+  .g { position: absolute; }
+  .trim { left: 5mm; top: 5mm; width: 420mm; height: 280mm; border: .3mm solid #00b7ff; }
+  .safe { border: .3mm dashed #ff00aa; }
+  .fold { left: 215mm; top: 0; height: 290mm; border-left: .3mm dashed #00ff88; }
+</style>
+</head>
+<body>
+<div class="spread">
+
+  <!-- LEFT PAGE -->
+  <section class="page left">
+    <div class="ph hero"><span>Hero photo · auditorium from the back, stage lit, seats in view</span></div>
+    <div class="band">
+      <div class="eyebrow">Now open</div>
+      <h1>Saraswathi Hall</h1>
+      <div class="tag">A new stage for music, dance &amp; theatre.</div>
+      <div class="open">Auditorium<b>250 Seats</b></div>
+    </div>
+  </section>
+
+  <!-- RIGHT PAGE -->
+  <section class="page right">
+    <p class="intro">
+      An intimate, fully air-conditioned auditorium designed for live performance,
+      with professional sound and lighting built in, a generous stage
+      and flexible seating for every kind of gathering.
+    </p>
+
+    <div class="rule"></div>
+
+    <div class="figures">
+      <div class="fig"><div class="n">250</div><div class="l">Movable seats</div></div>
+      <div class="fig"><div class="n">38<small>×</small>20<small> ft</small></div><div class="l">Stage</div></div>
+      <div class="fig"><div class="n">24<small> ch</small></div><div class="l">Digital sound console</div></div>
+    </div>
+
+    <div class="rule"></div>
+
+    <div class="facilities">
+      <div>Fully air-conditioned</div>
+      <div>Professional lighting consoles</div>
+      <div>Built-in sound &amp; lighting rig</div>
+      <div>Two green rooms, either side of stage</div>
+      <div>Full power generator backup</div>
+      <div>Passenger lift &amp; separate service lift</div>
+      <div>Dedicated dining hall floor</div>
+      <div>Flexible seating layouts</div>
+    </div>
+
+    <div class="strip">
+      <div class="ph" style="left:0;width:56mm"><span>Stage / lighting</span></div>
+      <div class="ph" style="left:59mm;width:56mm"><span>Green room</span></div>
+      <div class="ph" style="left:118mm;width:65mm"><span>Dining hall</span></div>
+    </div>
+
+    <div class="lower">
+      <div class="ph plan"><span>Floor plan · from building diagram</span></div>
+      <div class="ideal">
+        <em>Ideal for</em>
+        <ul>
+          <li>Arangetrams &amp; dance recitals</li>
+          <li>Music concerts</li>
+          <li>Theatre &amp; drama</li>
+          <li>School annual days</li>
+          <li>Seminars &amp; conferences</li>
+          <li>Award functions &amp; private events</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div>
+        <div class="name">Saraswathi Hall</div>
+        <div class="addr">[Address line 1]<br>[Area, City – PIN]</div>
+      </div>
+      <div class="contact">
+        <span>Bookings</span><br>[+91 00000 00000]<br>[email / website]
+      </div>
+      <div class="qr">QR<br>Map / Booking</div>
+    </div>
+  </section>
+
+  <div class="guides">
+    <div class="g trim"></div>
+    <div class="g safe" style="left:15mm;top:15mm;width:188mm;height:260mm"></div>
+    <div class="g safe" style="left:227mm;top:15mm;width:188mm;height:260mm"></div>
+    <div class="g fold"></div>
+  </div>
+</div>
+<script>if (location.hash === "#guides") document.body.classList.add("show-guides");</script>
+</body>
+</html>
