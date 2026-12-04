@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Saraswathi Hall – 2-page spread (draft 2)</title>
+<title>Saraswathi Hall – 2-page spread (draft 3)</title>
 <style>
   /* ---------- Print geometry ----------
      Trim per page : 210 x 280 mm   (spread 420 x 280)
@@ -29,7 +29,7 @@
 
   .spread {
     position: relative; width: 430mm; height: 290mm; overflow: hidden; display: flex;
-    background: url(assets/plaster-maroon.jpg) center / 430mm 290mm no-repeat;
+    background: url(assets/linen-maroon.jpg) center / 430mm 290mm no-repeat;
   }
   .page { position: relative; width: 215mm; height: 290mm; }
   .abs { position: absolute; }
@@ -38,7 +38,7 @@
 
   /* placeholder photo */
   .ph {
-    position: absolute; background: #241012; overflow: hidden;
+    position: absolute; background: #1a0809; overflow: hidden;
     background-image:
       linear-gradient(to top right, transparent calc(50% - .2mm), rgba(240,230,212,.16) 50%, transparent calc(50% + .2mm)),
       linear-gradient(to bottom right, transparent calc(50% - .2mm), rgba(240,230,212,.16) 50%, transparent calc(50% + .2mm));
@@ -58,19 +58,18 @@
   .divider b::after { content: ""; position: absolute; inset: .7mm; background: var(--brass); border-radius: 50%; }
 
   /* ---------- LEFT PAGE ---------- */
-  .left .mandala { left: 30mm; top: 160mm; width: 160mm; opacity: .17; }
-  .left .hero { left: 0; top: 0; width: 215mm; height: 168mm; box-shadow: 0 1mm 4mm rgba(10,2,3,.55); }
-  .left .hero::after { inset: auto 0 3mm 0; height: 0; border: 0; border-bottom: .35mm solid var(--brass); }
-  .left .bloom-c { left: 64mm; top: 138mm; width: 82mm; }
-  .left .bloom-l { left: 36mm; top: 156mm; width: 52mm; }
-  .left .bloom-r { left: 122mm; top: 156mm; width: 52mm; }
-  .left .vine { left: 4mm; top: 178mm; height: 112mm; }
-  .left .titles { left: 5mm; width: 210mm; top: 199mm; text-align: center; }
+  .left .mandala { left: 30mm; top: 166mm; width: 160mm; opacity: .12; }
+  .left .stage { left: 0; top: 0; width: 215mm; height: 172mm; }
+  .left .bloom-c { left: 72mm; top: 137mm; width: 76mm; }
+  .left .bloom-l { left: 41mm; top: 151mm; width: 48mm; }
+  .left .bloom-r { left: 131mm; top: 151mm; width: 48mm; }
+  .left .stems { left: -4mm; top: 168mm; height: 124mm; }
+  .left .titles { left: 5mm; width: 210mm; top: 203mm; text-align: center; }
   .eyebrow { font-size: 3.4mm; letter-spacing: 1.6mm; color: var(--brass); }
   .left h1 { font-size: 15.5mm; line-height: 1; letter-spacing: .7mm; margin-top: 4mm; text-shadow: 0 .4mm 1.2mm rgba(10,2,3,.5); }
   .left .divider { margin-top: 6mm; }
   .left .tag { font-size: 5mm; color: var(--ivory); margin-top: 5mm; letter-spacing: .2mm; }
-  .left .facts { left: 5mm; width: 210mm; top: 262mm; text-align: center; font-size: 3.3mm; letter-spacing: 1.1mm; color: var(--ivory-dim); }
+  .left .facts { left: 5mm; width: 210mm; top: 264mm; text-align: center; font-size: 3.3mm; letter-spacing: 1.1mm; color: var(--ivory-dim); }
   .left .facts em { font-style: normal; color: var(--brass); margin: 0 2.5mm; }
 
   /* ---------- RIGHT PAGE ---------- */
@@ -132,13 +131,14 @@
   <!-- ================= LEFT PAGE ================= -->
   <section class="page left">
     <img class="abs mandala" src="assets/mandala-brass.png" alt="">
-    <div class="ph hero"><span>Hero photo · auditorium from the back, stage lit, seats in view</span></div>
+    <!-- illustrated stage stands in for the hero photo (swap for a real photo later if one is shot) -->
+    <img class="abs stage" src="assets/stage.png" alt="">
 
-    <img class="abs bloom-l" src="assets/lotus-bloom-b.svg" alt="">
-    <img class="abs bloom-r" src="assets/lotus-bloom-b.svg" alt="" style="transform: scaleX(-1)">
-    <img class="abs bloom-c" src="assets/lotus-bloom.svg" alt="">
+    <img class="abs bloom-l" src="assets/ink-bloom-b.png" alt="">
+    <img class="abs bloom-r" src="assets/ink-bloom-b.png" alt="" style="transform: scaleX(-1)">
+    <img class="abs bloom-c" src="assets/ink-bloom-a.png" alt="">
 
-    <img class="abs vine" src="assets/lotus-vine.svg" alt="">
+    <img class="abs stems" src="assets/ink-stems.png" alt="">
 
     <div class="abs titles">
       <div class="sc eyebrow">Now open</div>
@@ -155,7 +155,7 @@
     <!-- frame with concave corners and lotus corner ornaments, after the Shivanjali logo frame -->
     <svg class="abs frame" viewBox="0 0 190 264" xmlns="http://www.w3.org/2000/svg">
       <path d="M14,0 H176 A14,14 0 0 0 190,14 V250 A14,14 0 0 0 176,264 H14 A14,14 0 0 0 0,250 V14 A14,14 0 0 0 14,0 Z"
-            fill="rgba(29,10,11,.18)" stroke="#c09a62" stroke-width=".4"/>
+            fill="rgba(60,16,19,.22)" stroke="#c09a62" stroke-width=".4"/>
       <path d="M17,2.6 H173 A16.6,16.6 0 0 0 187.4,17 V247 A16.6,16.6 0 0 0 173,261.4 H17 A16.6,16.6 0 0 0 2.6,247 V17 A16.6,16.6 0 0 0 17,2.6 Z"
             fill="none" stroke="#c09a62" stroke-width=".2" opacity=".7"/>
       <g fill="#c09a62">
@@ -165,9 +165,9 @@
         <image href="assets/corner-ornament.svg" x=".7" y=".7" width="10.4" height="10.4" transform="translate(190,264) scale(-1,-1)"/>
       </g>
       <g fill="none" stroke="#c09a62">
-        <circle cx="95" cy="0" r="1.6" stroke-width=".35" fill="#5a1c1f"/>
+        <circle cx="95" cy="0" r="1.6" stroke-width=".35" fill="#2a0c0e"/>
         <circle cx="95" cy="0" r=".55" fill="#c09a62" stroke="none"/>
-        <circle cx="95" cy="264" r="1.6" stroke-width=".35" fill="#5a1c1f"/>
+        <circle cx="95" cy="264" r="1.6" stroke-width=".35" fill="#2a0c0e"/>
         <circle cx="95" cy="264" r=".55" fill="#c09a62" stroke="none"/>
       </g>
     </svg>
