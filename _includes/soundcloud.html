@@ -1,10 +1,9 @@
 {%- comment -%}
   Usage: {% include soundcloud.html url="https://soundcloud.com/artist/track" %}
-  Optional: height="166" (single compact track) — default is a tall visual player.
+  Optional: height="166" for a slim single-track player (default 400 shows a track list).
 {%- endcomment -%}
-{%- assign sc_height = include.height | default: 450 -%}
-{%- if include.height -%}{%- assign sc_visual = "false" -%}{%- else -%}{%- assign sc_visual = "true" -%}{%- endif -%}
+{%- assign sc_height = include.height | default: 400 -%}
 <div class="sc-embed">
   <iframe title="SoundCloud player" width="100%" height="{{ sc_height }}" scrolling="no" frameborder="no" allow="autoplay" loading="lazy"
-    src="https://w.soundcloud.com/player/?url={{ include.url | url_encode }}&color=%237d1d1d&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual={{ sc_visual }}"></iframe>
+    src="https://w.soundcloud.com/player/?url={{ include.url | url_encode }}&color=%237d1d1d&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false"></iframe>
 </div>
