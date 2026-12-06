@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Saraswathi Hall – 2-page spread (draft 5)</title>
+<title>Saraswathi Hall – 2-page spread (draft 6)</title>
 <style>
   /* ---------- Print geometry ----------
      Trim per page : 210 x 280 mm   (spread 420 x 280)
@@ -66,71 +66,58 @@
   .divider b { display: block; width: 2.6mm; height: 2.6mm; border: .3mm solid var(--brass); border-radius: 50%; position: relative; }
   .divider b::after { content: ""; position: absolute; inset: .7mm; background: var(--brass); border-radius: 50%; }
 
-  /* ---------- LEFT PAGE ---------- */
-  .left .hero { left: 0; top: 0; width: 215mm; height: 150mm; box-shadow: none; background: none;
-    -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,.35) 0, #000 7%, #000 62%, transparent 100%),
-                        linear-gradient(to right, transparent 0, #000 9%, #000 91%, transparent 100%);
-    -webkit-mask-composite: source-in; mask-composite: intersect; }
+  /* ---------- LEFT PAGE : the photo page ---------- */
+  /* hero runs to the top, left and fold edges; the title sits on the photo */
+  .left .hero { left: 0; top: 0; width: 215mm; height: 170mm; box-shadow: none; }
   .left .hero::after { display: none; }
-  /* lift pure blacks to deep maroon so the photo sits in the page's colour world */
-  .left .hero .lift { position: absolute; inset: 0; background: #2c0b0e; mix-blend-mode: lighten; }
-  .left .hero .warm { position: absolute; inset: 0; background: #5a1a1e; mix-blend-mode: soft-light; opacity: .35; }
-  .left .sparkle { left: 150mm; top: 14mm; width: 30mm; opacity: .5; }
-  .left .swirl { left: 52mm; top: 124mm; width: 146mm; opacity: .7; }
-  .left .lotus { left: 4mm; top: 148mm; height: 144mm; }
-  .left .bud { left: 50mm; top: 238mm; height: 56mm; opacity: .75; }
-  .left .splat { left: 158mm; top: 236mm; width: 42mm; opacity: .45; }
-  .left .titles { left: 76mm; width: 131mm; top: 160mm; text-align: left; }
-  .eyebrow { font-size: 3.4mm; letter-spacing: 1.6mm; color: var(--brass); }
-  .left .headline { font-family: "Marcellus SC"; font-weight: 400; font-size: 10.6mm; line-height: 1.14; letter-spacing: .4mm;
-    color: var(--ivory); text-shadow: 0 .4mm 1.2mm rgba(10,2,3,.5); }
-  .left .rule-s { width: 26mm; height: .35mm; background: var(--brass); margin-top: 6mm; }
-  .left .presenting { margin-top: 5.5mm; }
-  .left .idealfor { left: 76mm; width: 131mm; top: 224mm; text-align: left; }
-  .left .idealfor .h { font-size: 3.6mm; letter-spacing: 1.5mm; color: var(--brass); }
-  .left .idealfor .items { margin-top: 4mm; font-size: 5.2mm; line-height: 1.25; }
-  .left .idealfor .items div { padding: 1.3mm 0; }
-  .left .idealfor .items div::before { content: ""; display: inline-block; width: 2.1mm; height: 2.1mm; border: .3mm solid var(--brass); transform: rotate(45deg); margin-right: 4mm; vertical-align: .6mm; }
-  .left .name { font-family: "Marcellus SC"; font-size: 8.5mm; letter-spacing: 1.2mm; color: var(--brass); margin-top: 2.5mm; }
+  .left .hero .lift { position: absolute; inset: 0; background: #241012; mix-blend-mode: lighten; }
+  .left .hero .shade { position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(26,7,9,.92) 0, rgba(26,7,9,.6) 26%, rgba(26,7,9,0) 52%),
+      linear-gradient(to right, rgba(26,7,9,.75) 0, rgba(26,7,9,0) 16%, rgba(26,7,9,0) 86%, rgba(26,7,9,.7) 100%),
+      linear-gradient(to bottom, rgba(26,7,9,.45) 0, rgba(26,7,9,0) 14%); }
+  .left .hero .edge { position: absolute; left: 0; right: 0; bottom: 0; height: .6mm; background: var(--brass); }
+  .left .titles { left: 17mm; width: 186mm; top: 104mm; }
+  .left .headline { font-family: "Marcellus SC"; font-size: 12.5mm; line-height: 1.1; letter-spacing: .3mm;
+    color: var(--ivory); text-shadow: 0 .5mm 2mm rgba(10,2,3,.7); }
+  .left .presentline { display: flex; align-items: center; gap: 4mm; margin-top: 5mm; }
+  .left .presentline i { display: block; width: 18mm; height: .35mm; background: var(--brass); }
+  .eyebrow { font-size: 3.6mm; letter-spacing: 1.6mm; color: var(--brass); }
+  .left .name { font-family: "Marcellus SC"; font-size: 11mm; letter-spacing: 1.4mm; color: var(--brass);
+    text-shadow: 0 .5mm 2mm rgba(10,2,3,.7); }
+  .left .grid { left: 17mm; top: 178mm; width: 186mm; }
+  .left .grid .main { position: relative; height: 58mm; }
+  .left .grid .row3 { position: relative; height: 36mm; margin-top: 4mm; }
+  .left .grid .row3 .photo { top: 0; height: 36mm; width: 59.33mm; }
 
-  /* ---------- RIGHT PAGE ---------- */
-  .right .inner { left: 23mm; top: 22mm; width: 168mm; }
-  .right .buds { left: 178mm; top: -10mm; width: 46mm; opacity: .6; }
-  .right .sparkle-r { left: 140mm; top: 8mm; width: 22mm; opacity: .45; }
-  .right .kicker { font-size: 3.2mm; letter-spacing: 1.4mm; color: var(--brass); text-align: center; }
-  .right .intro { font-size: 4.3mm; line-height: 1.6; text-align: center; margin: 4mm auto 0; width: 128mm; }
+  /* ---------- RIGHT PAGE : the information page ---------- */
+  .right .frame { left: 12mm; top: 13mm; width: 190mm; height: 264mm; }
+  .right .inner { left: 25mm; top: 24mm; width: 164mm; }
+  .right .crest { display: block; height: 22mm; margin: 0 auto 3mm; }
+  .right .kicker { font-size: 3.4mm; letter-spacing: 1.6mm; color: var(--brass); text-align: center; }
+  .right .intro { font-size: 4.7mm; line-height: 1.6; text-align: center; margin: 4mm auto 0; width: 136mm; }
+  .sech { font-size: 3.4mm; letter-spacing: 1.5mm; color: var(--brass); text-align: center; margin-top: 8mm; }
+  .idealfor { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8mm; row-gap: 3mm; margin-top: 4mm; }
+  .idealfor div { font-size: 5.2mm; line-height: 1.25; padding: 3.4mm 0; text-align: center;
+    border: .25mm solid rgba(192,154,98,.55); background: rgba(30,8,10,.25); }
   .rule { height: .3mm; background: var(--brass); opacity: .65; }
 
-  .figures { display: flex; margin-top: 6mm; padding: 5mm 0; border-top: .3mm solid rgba(192,154,98,.65); border-bottom: .3mm solid rgba(192,154,98,.65); }
+  .figures { display: flex; margin-top: 8mm; padding: 6mm 0; border-top: .3mm solid rgba(192,154,98,.65); border-bottom: .3mm solid rgba(192,154,98,.65); }
   .fig { flex: 1; text-align: center; }
   .fig + .fig { border-left: .25mm solid rgba(240,230,212,.28); }
-  .fig .n { font-size: 11.5mm; line-height: 1; }
+  .fig .n { font-size: 12.5mm; line-height: 1; }
   .fig .n small { font-size: 5mm; letter-spacing: .3mm; }
   .fig .l { font-size: 2.9mm; letter-spacing: .8mm; color: var(--ivory-dim); margin-top: 2.5mm; }
 
-  .facilities { display: grid; grid-template-columns: 1fr 1fr; column-gap: 10mm; margin-top: 3mm; }
-  .facilities div { font-size: 3.6mm; line-height: 1.3; padding: 2mm 0 2mm 6mm; border-bottom: .2mm solid rgba(240,230,212,.2); position: relative; }
+  .facilities { display: grid; grid-template-columns: 1fr 1fr; column-gap: 7mm; margin-top: 2mm; }
+  .facilities div { font-size: 3.9mm; line-height: 1.3; padding: 2.4mm 0 2.4mm 6mm; white-space: nowrap; border-bottom: .2mm solid rgba(240,230,212,.2); position: relative; }
   .facilities div::before {
-    content: ""; position: absolute; left: .6mm; top: 2.9mm; width: 2.2mm; height: 2.2mm;
+    content: ""; position: absolute; left: .6mm; top: 3.4mm; width: 2.2mm; height: 2.2mm;
     border: .3mm solid var(--brass); transform: rotate(45deg);
   }
 
-  .hallphoto { position: relative; height: 50mm; margin-top: 5mm; }
-  .row3 { position: relative; height: 33mm; margin-top: 4mm; }
-  .row3 .photo { top: 0; height: 33mm; }
-  .strip { position: relative; height: 42mm; margin-top: 7mm; }
-  .strip .ph { top: 0; height: 42mm; }
-
-  .lower { position: relative; height: 40mm; margin-top: 7mm; }
-  .lower .plan { left: 0; top: 0; width: 104mm; height: 40mm; }
-  .ideal { position: absolute; left: 113mm; top: 0; width: 56mm; }
-  .ideal .h { font-size: 3mm; letter-spacing: 1mm; color: var(--brass); }
-  .ideal ul { list-style: none; margin-top: 2mm; }
-  .ideal li { font-size: 3.7mm; line-height: 1.35; padding: 1.5mm 0; border-bottom: .2mm solid rgba(240,230,212,.2); }
-
-  .footer { left: 23mm; top: 244mm; width: 168mm; }
-  .footer .divider i { width: 70mm; opacity: .8; }
-  .footer .row { display: flex; align-items: center; margin-top: 5mm; gap: 6mm; }
+  .footer { left: 25mm; top: 236mm; width: 164mm; }
+  .footer .divider i { width: 66mm; opacity: .8; }
+  .footer .row { display: flex; align-items: center; margin-top: 4mm; gap: 6mm; padding-right: 4mm; }
   .footer .name { font-size: 6mm; letter-spacing: .4mm; }
   .footer .addr { font-size: 3.3mm; line-height: 1.5; color: var(--ivory-dim); margin-top: 1.2mm; }
   .footer .contact { margin-left: auto; text-align: right; font-size: 3.6mm; line-height: 1.5; }
@@ -153,37 +140,43 @@
 
   <!-- ================= LEFT PAGE ================= -->
   <section class="page left">
-    <div class="photo hero"><img src="photos/hero.jpg" alt=""><div class="lift"></div><div class="warm"></div></div>
-    <img class="abs sparkle" src="assets/ref/sparkle-dots-ivory.svg" alt="">
-    <img class="abs swirl" src="assets/ref/script-line-b-ivory.svg" alt="">
-
-    <img class="abs lotus" src="assets/ref/lotus-closed-gold.svg" alt="">
-    <img class="abs bud" src="assets/ref/bud-single-ivory.svg" alt="">
-    <img class="abs splat" src="assets/ref/splatter-field-gold.svg" alt="">
-
+    <div class="photo hero"><img src="photos/hero.jpg" alt=""><div class="lift"></div><div class="shade"></div><div class="edge"></div></div>
     <div class="abs titles">
       <div class="headline">A new stage for<br>dance, music &amp; theatre</div>
-      <div class="rule-s"></div>
-      <div class="sc eyebrow presenting">Presenting</div>
+      <div class="presentline"><span class="sc eyebrow">Presenting</span><i></i></div>
       <div class="name">Saraswathi Hall</div>
     </div>
 
-    <div class="abs idealfor">
-      <div class="sc h">Ideal for</div>
-      <div class="rm items">
-        <div>Music, dance &amp; theatre</div>
-        <div>Corporate meetings &amp; events</div>
-        <div>Exhibitions &amp; trade fairs</div>
-        <div>Family functions</div>
+    <div class="abs grid">
+      <div class="main">
+        <div class="photo" style="left:0;top:0;width:186mm;height:58mm"><img src="photos/main-hall.jpg" alt=""><div class="cap">The main hall · acoustic panelling, sound &amp; light rig</div></div>
+      </div>
+      <div class="row3">
+        <div class="photo" style="left:0"><img src="photos/dining-hall.jpg" alt=""><div class="cap">Dining hall</div></div>
+        <div class="photo" style="left:63.33mm"><img src="photos/kitchen.jpg" alt=""><div class="cap">Kitchen</div></div>
+        <div class="photo" style="left:126.67mm"><img src="photos/open-hall.jpg" alt=""><div class="cap">Open hall · top floor</div></div>
       </div>
     </div>
   </section>
 
   <!-- ================= RIGHT PAGE ================= -->
   <section class="page right">
-    <img class="abs buds" src="assets/ref/buds-cluster-ivory.svg" alt="">
-    <img class="abs sparkle-r" src="assets/ref/sparkle-dots-ivory.svg" alt="">
+    <!-- frame with concave corners, after the Shivanjali logo frame -->
+    <svg class="abs frame" viewBox="0 0 190 264" xmlns="http://www.w3.org/2000/svg">
+      <path d="M14,0 H176 A14,14 0 0 0 190,14 V250 A14,14 0 0 0 176,264 H14 A14,14 0 0 0 0,250 V14 A14,14 0 0 0 14,0 Z"
+            fill="rgba(40,10,12,.28)" stroke="#c09a62" stroke-width=".4"/>
+      <path d="M17,2.6 H173 A16.6,16.6 0 0 0 187.4,17 V247 A16.6,16.6 0 0 0 173,261.4 H17 A16.6,16.6 0 0 0 2.6,247 V17 A16.6,16.6 0 0 0 17,2.6 Z"
+            fill="none" stroke="#c09a62" stroke-width=".2" opacity=".7"/>
+      <g stroke="#c09a62">
+        <circle cx="95" cy="0" r="1.6" stroke-width=".35" fill="#2a0c0e"/>
+        <circle cx="95" cy="0" r=".55" fill="#c09a62" stroke="none"/>
+        <circle cx="95" cy="264" r="1.6" stroke-width=".35" fill="#2a0c0e"/>
+        <circle cx="95" cy="264" r=".55" fill="#c09a62" stroke="none"/>
+      </g>
+    </svg>
+
     <div class="abs inner">
+      <img class="crest" src="assets/ref/lotus-open-gold.svg" alt="">
       <div class="sc kicker">An auditorium for the city</div>
       <p class="rm intro">
         An intimate, fully air-conditioned hall built for live performance,
@@ -210,13 +203,12 @@
         <div>Separate service lift for equipment</div>
       </div>
 
-      <div class="hallphoto">
-        <div class="photo" style="left:0;top:0;width:168mm;height:50mm"><img src="photos/main-hall.jpg" alt=""><div class="cap">The main hall · acoustic panelling, sound &amp; light rig</div></div>
-      </div>
-      <div class="row3">
-        <div class="photo" style="left:0;width:53mm"><img src="photos/dining-hall.jpg" alt=""><div class="cap">Dining hall</div></div>
-        <div class="photo" style="left:57.5mm;width:53mm"><img src="photos/kitchen.jpg" alt=""><div class="cap">Kitchen</div></div>
-        <div class="photo" style="left:115mm;width:53mm"><img src="photos/open-hall.jpg" alt=""><div class="cap">Open hall · top floor</div></div>
+      <div class="sc sech">Ideal for</div>
+      <div class="rm idealfor">
+        <div>Music, dance &amp; theatre</div>
+        <div>Corporate meetings &amp; events</div>
+        <div>Exhibitions &amp; trade fairs</div>
+        <div>Family functions</div>
       </div>
     </div>
 
