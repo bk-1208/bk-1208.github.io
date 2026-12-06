@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Saraswathi Hall – 2-page spread (draft 3)</title>
+<title>Saraswathi Hall – 2-page spread (draft 4)</title>
 <style>
   /* ---------- Print geometry ----------
      Trim per page : 210 x 280 mm   (spread 420 x 280)
@@ -60,6 +60,8 @@
   /* ---------- LEFT PAGE ---------- */
   .left .mandala { left: 30mm; top: 166mm; width: 160mm; opacity: .12; }
   .left .stage { left: 0; top: 0; width: 215mm; height: 172mm; }
+  .left .hero { left: 0; top: 0; width: 215mm; height: 168mm; box-shadow: 0 1mm 4mm rgba(10,2,3,.55); }
+  .left .hero::after { inset: auto 0 3mm 0; height: 0; border: 0; border-bottom: .35mm solid var(--brass); }
   .left .bloom-c { left: 72mm; top: 137mm; width: 76mm; }
   .left .bloom-l { left: 41mm; top: 151mm; width: 48mm; }
   .left .bloom-r { left: 131mm; top: 151mm; width: 48mm; }
@@ -131,8 +133,8 @@
   <!-- ================= LEFT PAGE ================= -->
   <section class="page left">
     <img class="abs mandala" src="assets/mandala-brass.png" alt="">
-    <!-- illustrated stage stands in for the hero photo (swap for a real photo later if one is shot) -->
-    <img class="abs stage" src="assets/stage.png" alt="">
+    <div class="ph hero"><span>Hero photo · auditorium from the back, stage lit, seats in view</span></div>
+    <!-- fallback if no hero photo: <img class="abs stage" src="assets/stage.png" alt=""> -->
 
     <img class="abs bloom-l" src="assets/ink-bloom-b.png" alt="">
     <img class="abs bloom-r" src="assets/ink-bloom-b.png" alt="" style="transform: scaleX(-1)">
