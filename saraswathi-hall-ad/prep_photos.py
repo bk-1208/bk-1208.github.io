@@ -5,12 +5,12 @@ import numpy as np
 
 # name: (source, target aspect w/h, crop box x0,y0,x1 (y1 derived from aspect), warmth)
 SLOTS = {
-    "hero":       ("stage-lights.webp",      215 / 140, (570, 30, 1430), .4),
+    "hero":       ("stage-lights.webp",      215 / 145, (585, 30, 1415), .4),
     "hero-houselights": ("stage-houselights.webp", 215 / 130, (271, 0, 1819), 1.0),
-    "main-hall":  ("main-hall.webp",          186 / 72,  (330, 60, 1730), 1.0),
-    "dining-hall":("dining-hall.webp",        59.33 / 51, (600, 90, 1600), .6),
-    "kitchen":    ("kitchen.webp",            59.33 / 51, (750, 60, 1750), 1.4),
-    "open-hall":  ("open-hall.webp",          59.33 / 51, (500, 80, 1500), 1.0),
+    "main-hall":  ("main-hall.webp",          186 / 64,  (330, 80, 1730), 1.0),
+    "dining-hall":("dining-hall.webp",        59.33 / 45, (600, 120, 1600), .6),
+    "kitchen":    ("kitchen.webp",            59.33 / 45, (750, 80, 1750), 1.4),
+    "open-hall":  ("open-hall.webp",          59.33 / 45, (500, 100, 1500), 1.0),
 }
 WM = (1840, 780)   # anything right of x and below y in the source may contain the watermark
 
