@@ -67,31 +67,31 @@
   .divider b::after { content: ""; position: absolute; inset: .7mm; background: var(--brass); border-radius: 50%; }
 
   /* ---------- LEFT PAGE ---------- */
-  .left .mandala { left: 30mm; top: 122mm; width: 160mm; opacity: .12; }
+  .left .mandala { left: 30mm; top: 142mm; width: 160mm; opacity: .12; }
   .left .stage { left: 0; top: 0; width: 215mm; height: 172mm; }
-  .left .hero { left: 0; top: 0; width: 215mm; height: 122mm; box-shadow: none; background: none;
-    -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,.35) 0, #000 9%, #000 58%, transparent 100%),
+  .left .hero { left: 0; top: 0; width: 215mm; height: 150mm; box-shadow: none; background: none;
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,.35) 0, #000 7%, #000 62%, transparent 100%),
                         linear-gradient(to right, transparent 0, #000 9%, #000 91%, transparent 100%);
     -webkit-mask-composite: source-in; mask-composite: intersect; }
   .left .hero::after { display: none; }
   /* lift pure blacks to deep maroon so the photo sits in the page's colour world */
   .left .hero .lift { position: absolute; inset: 0; background: #2c0b0e; mix-blend-mode: lighten; }
   .left .hero .warm { position: absolute; inset: 0; background: #5a1a1e; mix-blend-mode: soft-light; opacity: .35; }
-  .left .bloom-c { left: 72mm; top: 92mm; width: 76mm; }
-  .left .bloom-l { left: 41mm; top: 106mm; width: 48mm; }
-  .left .bloom-r { left: 131mm; top: 106mm; width: 48mm; }
-  .left .stems { left: -4mm; top: 168mm; height: 124mm; }
-  .left .idealfor { left: 5mm; width: 210mm; top: 219mm; text-align: center; }
-  .left .idealfor .h { font-size: 3.1mm; letter-spacing: 1.3mm; color: var(--brass); }
-  .left .idealfor .items { display: grid; grid-template-columns: 66mm 72mm; justify-content: center; text-align: left; column-gap: 12mm; row-gap: 2.6mm; margin-top: 4mm; font-size: 4.2mm; }
-  .left .idealfor .items div::before { content: ""; display: inline-block; width: 1.8mm; height: 1.8mm; border: .3mm solid var(--brass); transform: rotate(45deg); margin-right: 3mm; vertical-align: .5mm; }
-  .left .titles { left: 5mm; width: 210mm; top: 152mm; text-align: center; }
+  .left .bloom-c { left: 72mm; top: 97mm; width: 76mm; }
+  .left .bloom-l { left: 41mm; top: 111mm; width: 48mm; }
+  .left .bloom-r { left: 131mm; top: 111mm; width: 48mm; }
+  .left .stems { left: -9mm; top: 178mm; height: 114mm; }
+  .left .idealfor { left: 5mm; width: 210mm; top: 228mm; text-align: center; }
+  .left .idealfor .h { font-size: 4mm; letter-spacing: 1.6mm; color: var(--brass); }
+  .left .idealfor .items { display: grid; grid-template-columns: 70mm 80mm; justify-content: center; text-align: left; column-gap: 8mm; row-gap: 4.5mm; margin-top: 5.5mm; font-size: 5.4mm; }
+  .left .idealfor .items div::before { content: ""; display: inline-block; width: 2.3mm; height: 2.3mm; border: .3mm solid var(--brass); transform: rotate(45deg); margin-right: 3mm; vertical-align: .5mm; }
+  .left .titles { left: 5mm; width: 210mm; top: 156mm; text-align: center; }
   .eyebrow { font-size: 3.4mm; letter-spacing: 1.6mm; color: var(--brass); }
-  .left h1 { font-size: 15.5mm; line-height: 1; letter-spacing: .7mm; margin-top: 4mm; text-shadow: 0 .4mm 1.2mm rgba(10,2,3,.5); }
+  .left .headline { font-family: "Marcellus SC"; font-weight: 400; font-size: 12.5mm; line-height: 1.12; letter-spacing: .5mm;
+    color: var(--ivory); text-shadow: 0 .4mm 1.2mm rgba(10,2,3,.5); }
   .left .divider { margin-top: 6mm; }
-  .left .tag { font-size: 5mm; color: var(--ivory); margin-top: 5mm; letter-spacing: .2mm; }
-  .left .facts { left: 5mm; width: 210mm; top: 264mm; text-align: center; font-size: 3.3mm; letter-spacing: 1.1mm; color: var(--ivory-dim); }
-  .left .facts em { font-style: normal; color: var(--brass); margin: 0 2.5mm; }
+  .left .presenting { margin-top: 5.5mm; }
+  .left .name { font-family: "Marcellus SC"; font-size: 8.5mm; letter-spacing: 1.2mm; color: var(--brass); margin-top: 2.5mm; }
 
   /* ---------- RIGHT PAGE ---------- */
   .right .frame { left: 12mm; top: 13mm; width: 190mm; height: 264mm; }
@@ -165,10 +165,10 @@
     <img class="abs stems" src="assets/ink-stems.png" alt="">
 
     <div class="abs titles">
-      <div class="sc eyebrow">Now open</div>
-      <h1 class="sc">Saraswathi Hall</h1>
+      <div class="headline">A new stage for<br>dance, music &amp; theatre</div>
       <div class="divider"><i></i><b></b><i></i></div>
-      <div class="rm tag">A new stage for performance, celebration &amp; gathering.</div>
+      <div class="sc eyebrow presenting">Presenting</div>
+      <div class="name">Saraswathi Hall</div>
     </div>
 
     <div class="abs idealfor">
@@ -181,7 +181,6 @@
       </div>
     </div>
 
-    <div class="abs sc facts">250 seats<em>·</em>Air-conditioned<em>·</em>Dining hall<em>·</em>Open hall</div>
   </section>
 
   <!-- ================= RIGHT PAGE ================= -->

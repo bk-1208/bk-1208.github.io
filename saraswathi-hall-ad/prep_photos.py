@@ -5,7 +5,7 @@ import numpy as np
 
 # name: (source, target aspect w/h, crop box x0,y0,x1 (y1 derived from aspect), warmth)
 SLOTS = {
-    "hero":       ("stage-lights.webp",      215 / 115, (430, 30, 1610), .4),
+    "hero":       ("stage-lights.webp",      215 / 150, (515, 62, 1525), .4),
     "hero-houselights": ("stage-houselights.webp", 215 / 130, (271, 0, 1819), 1.0),
     "main-hall":  ("main-hall.webp",          168 / 50,  (340, 115, 1660), 1.0),
     "dining-hall":("dining-hall.webp",        53 / 33,   (430, 240, 1750), .6),
