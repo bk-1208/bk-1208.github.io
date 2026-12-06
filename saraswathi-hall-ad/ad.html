@@ -67,23 +67,25 @@
   .divider b::after { content: ""; position: absolute; inset: .7mm; background: var(--brass); border-radius: 50%; }
 
   /* ---------- LEFT PAGE ---------- */
-  .left .mandala { left: 30mm; top: 128mm; width: 160mm; opacity: .12; }
+  .left .mandala { left: 30mm; top: 122mm; width: 160mm; opacity: .12; }
   .left .stage { left: 0; top: 0; width: 215mm; height: 172mm; }
-  .left .hero { left: 0; top: 0; width: 215mm; height: 130mm; box-shadow: 0 1mm 4mm rgba(10,2,3,.6); }
-  .left .hero::after { inset: auto 0 3mm 0; height: 0; border: 0; border-bottom: .35mm solid var(--brass); }
-  .left .hero .fade { position: absolute; left: 0; right: 0; bottom: 0; height: 52mm;
-    background: linear-gradient(to top, rgba(30,8,10,.92) 0%, rgba(30,8,10,.55) 45%, rgba(30,8,10,0) 100%); }
-  .left .hero .topfade { position: absolute; left: 0; right: 0; top: 0; height: 14mm;
-    background: linear-gradient(to bottom, rgba(30,8,10,.45), rgba(30,8,10,0)); }
-  .left .bloom-c { left: 72mm; top: 99mm; width: 76mm; }
-  .left .bloom-l { left: 41mm; top: 113mm; width: 48mm; }
-  .left .bloom-r { left: 131mm; top: 113mm; width: 48mm; }
+  .left .hero { left: 0; top: 0; width: 215mm; height: 122mm; box-shadow: none; background: none;
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,.35) 0, #000 9%, #000 58%, transparent 100%),
+                        linear-gradient(to right, transparent 0, #000 9%, #000 91%, transparent 100%);
+    -webkit-mask-composite: source-in; mask-composite: intersect; }
+  .left .hero::after { display: none; }
+  /* lift pure blacks to deep maroon so the photo sits in the page's colour world */
+  .left .hero .lift { position: absolute; inset: 0; background: #2c0b0e; mix-blend-mode: lighten; }
+  .left .hero .warm { position: absolute; inset: 0; background: #5a1a1e; mix-blend-mode: soft-light; opacity: .35; }
+  .left .bloom-c { left: 72mm; top: 92mm; width: 76mm; }
+  .left .bloom-l { left: 41mm; top: 106mm; width: 48mm; }
+  .left .bloom-r { left: 131mm; top: 106mm; width: 48mm; }
   .left .stems { left: -4mm; top: 168mm; height: 124mm; }
-  .left .idealfor { left: 5mm; width: 210mm; top: 218mm; text-align: center; }
+  .left .idealfor { left: 5mm; width: 210mm; top: 219mm; text-align: center; }
   .left .idealfor .h { font-size: 3.1mm; letter-spacing: 1.3mm; color: var(--brass); }
   .left .idealfor .items { display: grid; grid-template-columns: 66mm 72mm; justify-content: center; text-align: left; column-gap: 12mm; row-gap: 2.6mm; margin-top: 4mm; font-size: 4.2mm; }
   .left .idealfor .items div::before { content: ""; display: inline-block; width: 1.8mm; height: 1.8mm; border: .3mm solid var(--brass); transform: rotate(45deg); margin-right: 3mm; vertical-align: .5mm; }
-  .left .titles { left: 5mm; width: 210mm; top: 157mm; text-align: center; }
+  .left .titles { left: 5mm; width: 210mm; top: 152mm; text-align: center; }
   .eyebrow { font-size: 3.4mm; letter-spacing: 1.6mm; color: var(--brass); }
   .left h1 { font-size: 15.5mm; line-height: 1; letter-spacing: .7mm; margin-top: 4mm; text-shadow: 0 .4mm 1.2mm rgba(10,2,3,.5); }
   .left .divider { margin-top: 6mm; }
@@ -153,7 +155,7 @@
   <!-- ================= LEFT PAGE ================= -->
   <section class="page left">
     <img class="abs mandala" src="assets/mandala-brass.png" alt="">
-    <div class="photo hero"><img src="photos/hero.jpg" alt=""><div class="topfade"></div><div class="fade"></div></div>
+    <div class="photo hero"><img src="photos/hero.jpg" alt=""><div class="lift"></div><div class="warm"></div></div>
     <!-- fallback if no hero photo: <img class="abs stage" src="assets/stage.png" alt=""> -->
 
     <img class="abs bloom-l" src="assets/ink-bloom-b.png" alt="">
