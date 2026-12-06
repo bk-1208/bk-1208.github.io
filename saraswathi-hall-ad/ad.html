@@ -135,11 +135,9 @@
   .footer .addr { font-size: 3.3mm; line-height: 1.5; color: var(--ivory-dim); margin-top: 1.2mm; }
   .footer .contact { margin-left: auto; text-align: right; font-size: 3.6mm; line-height: 1.5; }
   .footer .contact .h { font-size: 2.9mm; letter-spacing: .9mm; color: var(--brass); }
-  .qr {
-    width: 20mm; height: 20mm; border: .3mm dashed var(--ivory-dim); flex: none;
-    display: flex; align-items: center; justify-content: center; text-align: center;
-    font-size: 2.5mm; color: var(--ivory-dim); letter-spacing: .3mm;
-  }
+  .qr { flex: none; display: flex; flex-direction: column; align-items: center; gap: 1.4mm; }
+  .qr img { display: block; width: 24mm; height: 24mm; border-radius: 1.2mm; outline: .3mm solid var(--brass); outline-offset: .8mm; }
+  .qr span { font-size: 2.4mm; letter-spacing: .6mm; color: var(--brass); }
 
   /* ---------- Guides (preview only: open with #guides) ---------- */
   .guides { display: none; position: absolute; inset: 0; pointer-events: none; z-index: 99; }
@@ -227,13 +225,13 @@
       <div class="row">
         <div>
           <div class="sc name">Saraswathi Hall</div>
-          <div class="rm addr">[Address line 1] · [Area, City – PIN]</div>
+          <div class="rm addr">No 3, New Thillai Nagar, PN Pudur,<br>Coimbatore – 641041</div>
         </div>
         <div class="contact rm">
           <div class="sc h">Bookings</div>
-          [+91 00000 00000]<br>[email / website]
+          Saravanan<br>+91 98422 85736
         </div>
-        <div class="sc qr">QR<br>Map /<br>Booking</div>
+        <div class="qr"><img src="assets/qr-maps.svg" alt="Map QR"><span class="sc">Find us</span></div>
       </div>
     </div>
   </section>
