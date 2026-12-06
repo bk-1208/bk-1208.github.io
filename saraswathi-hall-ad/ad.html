@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Saraswathi Hall – 2-page spread (draft 4 · photos)</title>
+<title>Saraswathi Hall – 2-page spread (draft 5)</title>
 <style>
   /* ---------- Print geometry ----------
      Trim per page : 210 x 280 mm   (spread 420 x 280)
@@ -29,7 +29,7 @@
 
   .spread {
     position: relative; width: 430mm; height: 290mm; overflow: hidden; display: flex;
-    background: url(assets/linen-maroon.jpg) center / 430mm 290mm no-repeat;
+    background: url(assets/wash-maroon.jpg) center / 430mm 290mm no-repeat;
   }
   .page { position: relative; width: 215mm; height: 290mm; }
   .abs { position: absolute; }
@@ -67,8 +67,6 @@
   .divider b::after { content: ""; position: absolute; inset: .7mm; background: var(--brass); border-radius: 50%; }
 
   /* ---------- LEFT PAGE ---------- */
-  .left .mandala { left: 30mm; top: 142mm; width: 160mm; opacity: .12; }
-  .left .stage { left: 0; top: 0; width: 215mm; height: 172mm; }
   .left .hero { left: 0; top: 0; width: 215mm; height: 150mm; box-shadow: none; background: none;
     -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,.35) 0, #000 7%, #000 62%, transparent 100%),
                         linear-gradient(to right, transparent 0, #000 9%, #000 91%, transparent 100%);
@@ -77,27 +75,30 @@
   /* lift pure blacks to deep maroon so the photo sits in the page's colour world */
   .left .hero .lift { position: absolute; inset: 0; background: #2c0b0e; mix-blend-mode: lighten; }
   .left .hero .warm { position: absolute; inset: 0; background: #5a1a1e; mix-blend-mode: soft-light; opacity: .35; }
-  .left .bloom-c { left: 72mm; top: 97mm; width: 76mm; }
-  .left .bloom-l { left: 41mm; top: 111mm; width: 48mm; }
-  .left .bloom-r { left: 131mm; top: 111mm; width: 48mm; }
-  .left .stems { left: -9mm; top: 178mm; height: 114mm; }
-  .left .idealfor { left: 5mm; width: 210mm; top: 228mm; text-align: center; }
-  .left .idealfor .h { font-size: 4mm; letter-spacing: 1.6mm; color: var(--brass); }
-  .left .idealfor .items { display: grid; grid-template-columns: 70mm 80mm; justify-content: center; text-align: left; column-gap: 8mm; row-gap: 4.5mm; margin-top: 5.5mm; font-size: 5.4mm; }
-  .left .idealfor .items div::before { content: ""; display: inline-block; width: 2.3mm; height: 2.3mm; border: .3mm solid var(--brass); transform: rotate(45deg); margin-right: 3mm; vertical-align: .5mm; }
-  .left .titles { left: 5mm; width: 210mm; top: 156mm; text-align: center; }
+  .left .sparkle { left: 150mm; top: 14mm; width: 30mm; opacity: .5; }
+  .left .swirl { left: 52mm; top: 124mm; width: 146mm; opacity: .7; }
+  .left .lotus { left: 4mm; top: 148mm; height: 144mm; }
+  .left .bud { left: 50mm; top: 238mm; height: 56mm; opacity: .75; }
+  .left .splat { left: 158mm; top: 236mm; width: 42mm; opacity: .45; }
+  .left .titles { left: 76mm; width: 131mm; top: 160mm; text-align: left; }
   .eyebrow { font-size: 3.4mm; letter-spacing: 1.6mm; color: var(--brass); }
-  .left .headline { font-family: "Marcellus SC"; font-weight: 400; font-size: 12.5mm; line-height: 1.12; letter-spacing: .5mm;
+  .left .headline { font-family: "Marcellus SC"; font-weight: 400; font-size: 10.6mm; line-height: 1.14; letter-spacing: .4mm;
     color: var(--ivory); text-shadow: 0 .4mm 1.2mm rgba(10,2,3,.5); }
-  .left .divider { margin-top: 6mm; }
+  .left .rule-s { width: 26mm; height: .35mm; background: var(--brass); margin-top: 6mm; }
   .left .presenting { margin-top: 5.5mm; }
+  .left .idealfor { left: 76mm; width: 131mm; top: 224mm; text-align: left; }
+  .left .idealfor .h { font-size: 3.6mm; letter-spacing: 1.5mm; color: var(--brass); }
+  .left .idealfor .items { margin-top: 4mm; font-size: 5.2mm; line-height: 1.25; }
+  .left .idealfor .items div { padding: 1.3mm 0; }
+  .left .idealfor .items div::before { content: ""; display: inline-block; width: 2.1mm; height: 2.1mm; border: .3mm solid var(--brass); transform: rotate(45deg); margin-right: 4mm; vertical-align: .6mm; }
   .left .name { font-family: "Marcellus SC"; font-size: 8.5mm; letter-spacing: 1.2mm; color: var(--brass); margin-top: 2.5mm; }
 
   /* ---------- RIGHT PAGE ---------- */
-  .right .frame { left: 12mm; top: 13mm; width: 190mm; height: 264mm; }
-  .right .inner { left: 23mm; top: 25mm; width: 168mm; }
+  .right .inner { left: 23mm; top: 22mm; width: 168mm; }
+  .right .buds { left: 178mm; top: -10mm; width: 46mm; opacity: .6; }
+  .right .sparkle-r { left: 140mm; top: 8mm; width: 22mm; opacity: .45; }
   .right .kicker { font-size: 3.2mm; letter-spacing: 1.4mm; color: var(--brass); text-align: center; }
-  .right .intro { font-size: 4.3mm; line-height: 1.6; text-align: center; margin: 4mm auto 0; width: 150mm; }
+  .right .intro { font-size: 4.3mm; line-height: 1.6; text-align: center; margin: 4mm auto 0; width: 128mm; }
   .rule { height: .3mm; background: var(--brass); opacity: .65; }
 
   .figures { display: flex; margin-top: 6mm; padding: 5mm 0; border-top: .3mm solid rgba(192,154,98,.65); border-bottom: .3mm solid rgba(192,154,98,.65); }
@@ -154,19 +155,17 @@
 
   <!-- ================= LEFT PAGE ================= -->
   <section class="page left">
-    <img class="abs mandala" src="assets/mandala-brass.png" alt="">
     <div class="photo hero"><img src="photos/hero.jpg" alt=""><div class="lift"></div><div class="warm"></div></div>
-    <!-- fallback if no hero photo: <img class="abs stage" src="assets/stage.png" alt=""> -->
+    <img class="abs sparkle" src="assets/ref/sparkle-dots-ivory.svg" alt="">
+    <img class="abs swirl" src="assets/ref/script-line-b-ivory.svg" alt="">
 
-    <img class="abs bloom-l" src="assets/ink-bloom-b.png" alt="">
-    <img class="abs bloom-r" src="assets/ink-bloom-b.png" alt="" style="transform: scaleX(-1)">
-    <img class="abs bloom-c" src="assets/ink-bloom-a.png" alt="">
-
-    <img class="abs stems" src="assets/ink-stems.png" alt="">
+    <img class="abs lotus" src="assets/ref/lotus-closed-gold.svg" alt="">
+    <img class="abs bud" src="assets/ref/bud-single-ivory.svg" alt="">
+    <img class="abs splat" src="assets/ref/splatter-field-gold.svg" alt="">
 
     <div class="abs titles">
       <div class="headline">A new stage for<br>dance, music &amp; theatre</div>
-      <div class="divider"><i></i><b></b><i></i></div>
+      <div class="rule-s"></div>
       <div class="sc eyebrow presenting">Presenting</div>
       <div class="name">Saraswathi Hall</div>
     </div>
@@ -180,31 +179,12 @@
         <div>Family functions</div>
       </div>
     </div>
-
   </section>
 
   <!-- ================= RIGHT PAGE ================= -->
   <section class="page right">
-    <!-- frame with concave corners and lotus corner ornaments, after the Shivanjali logo frame -->
-    <svg class="abs frame" viewBox="0 0 190 264" xmlns="http://www.w3.org/2000/svg">
-      <path d="M14,0 H176 A14,14 0 0 0 190,14 V250 A14,14 0 0 0 176,264 H14 A14,14 0 0 0 0,250 V14 A14,14 0 0 0 14,0 Z"
-            fill="rgba(60,16,19,.22)" stroke="#c09a62" stroke-width=".4"/>
-      <path d="M17,2.6 H173 A16.6,16.6 0 0 0 187.4,17 V247 A16.6,16.6 0 0 0 173,261.4 H17 A16.6,16.6 0 0 0 2.6,247 V17 A16.6,16.6 0 0 0 17,2.6 Z"
-            fill="none" stroke="#c09a62" stroke-width=".2" opacity=".7"/>
-      <g fill="#c09a62">
-        <image href="assets/corner-ornament.svg" x=".7" y=".7" width="10.4" height="10.4"/>
-        <image href="assets/corner-ornament.svg" x=".7" y=".7" width="10.4" height="10.4" transform="translate(190,0) scale(-1,1)"/>
-        <image href="assets/corner-ornament.svg" x=".7" y=".7" width="10.4" height="10.4" transform="translate(0,264) scale(1,-1)"/>
-        <image href="assets/corner-ornament.svg" x=".7" y=".7" width="10.4" height="10.4" transform="translate(190,264) scale(-1,-1)"/>
-      </g>
-      <g fill="none" stroke="#c09a62">
-        <circle cx="95" cy="0" r="1.6" stroke-width=".35" fill="#2a0c0e"/>
-        <circle cx="95" cy="0" r=".55" fill="#c09a62" stroke="none"/>
-        <circle cx="95" cy="264" r="1.6" stroke-width=".35" fill="#2a0c0e"/>
-        <circle cx="95" cy="264" r=".55" fill="#c09a62" stroke="none"/>
-      </g>
-    </svg>
-
+    <img class="abs buds" src="assets/ref/buds-cluster-ivory.svg" alt="">
+    <img class="abs sparkle-r" src="assets/ref/sparkle-dots-ivory.svg" alt="">
     <div class="abs inner">
       <div class="sc kicker">An auditorium for the city</div>
       <p class="rm intro">
