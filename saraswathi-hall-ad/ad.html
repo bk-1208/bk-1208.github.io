@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Saraswathi Hall – 2-page spread (draft 4)</title>
+<title>Saraswathi Hall – 2-page spread (draft 4 · photos)</title>
 <style>
   /* ---------- Print geometry ----------
      Trim per page : 210 x 280 mm   (spread 420 x 280)
@@ -51,6 +51,15 @@
     background: #241012; padding: 1.2mm 3mm; border: .2mm solid rgba(240,230,212,.3); position: relative; z-index: 1;
   }
 
+  .photo { position: absolute; overflow: hidden; box-shadow: 0 .8mm 2.5mm rgba(10,2,3,.5); background: #1a0809; }
+  .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .photo::after { content: ""; position: absolute; inset: 1.6mm; border: .25mm solid rgba(220,181,120,.75); pointer-events: none; }
+  .photo .cap {
+    position: absolute; left: 0; right: 0; bottom: 0; padding: 6mm 3.5mm 3mm;
+    background: linear-gradient(to top, rgba(20,6,7,.85), rgba(20,6,7,0));
+    font-family: "Marcellus SC"; font-size: 2.7mm; letter-spacing: .7mm; color: var(--ivory);
+  }
+
   /* little rule — dot — rule divider borrowed from the Shivanjali frame */
   .divider { display: flex; align-items: center; justify-content: center; gap: 2.2mm; }
   .divider i { display: block; height: .3mm; width: 22mm; background: var(--brass); }
@@ -58,15 +67,23 @@
   .divider b::after { content: ""; position: absolute; inset: .7mm; background: var(--brass); border-radius: 50%; }
 
   /* ---------- LEFT PAGE ---------- */
-  .left .mandala { left: 30mm; top: 166mm; width: 160mm; opacity: .12; }
+  .left .mandala { left: 30mm; top: 128mm; width: 160mm; opacity: .12; }
   .left .stage { left: 0; top: 0; width: 215mm; height: 172mm; }
-  .left .hero { left: 0; top: 0; width: 215mm; height: 168mm; box-shadow: 0 1mm 4mm rgba(10,2,3,.55); }
+  .left .hero { left: 0; top: 0; width: 215mm; height: 130mm; box-shadow: 0 1mm 4mm rgba(10,2,3,.6); }
   .left .hero::after { inset: auto 0 3mm 0; height: 0; border: 0; border-bottom: .35mm solid var(--brass); }
-  .left .bloom-c { left: 72mm; top: 137mm; width: 76mm; }
-  .left .bloom-l { left: 41mm; top: 151mm; width: 48mm; }
-  .left .bloom-r { left: 131mm; top: 151mm; width: 48mm; }
+  .left .hero .fade { position: absolute; left: 0; right: 0; bottom: 0; height: 52mm;
+    background: linear-gradient(to top, rgba(30,8,10,.92) 0%, rgba(30,8,10,.55) 45%, rgba(30,8,10,0) 100%); }
+  .left .hero .topfade { position: absolute; left: 0; right: 0; top: 0; height: 14mm;
+    background: linear-gradient(to bottom, rgba(30,8,10,.45), rgba(30,8,10,0)); }
+  .left .bloom-c { left: 72mm; top: 99mm; width: 76mm; }
+  .left .bloom-l { left: 41mm; top: 113mm; width: 48mm; }
+  .left .bloom-r { left: 131mm; top: 113mm; width: 48mm; }
   .left .stems { left: -4mm; top: 168mm; height: 124mm; }
-  .left .titles { left: 5mm; width: 210mm; top: 203mm; text-align: center; }
+  .left .idealfor { left: 5mm; width: 210mm; top: 218mm; text-align: center; }
+  .left .idealfor .h { font-size: 3.1mm; letter-spacing: 1.3mm; color: var(--brass); }
+  .left .idealfor .items { display: grid; grid-template-columns: 66mm 72mm; justify-content: center; text-align: left; column-gap: 12mm; row-gap: 2.6mm; margin-top: 4mm; font-size: 4.2mm; }
+  .left .idealfor .items div::before { content: ""; display: inline-block; width: 1.8mm; height: 1.8mm; border: .3mm solid var(--brass); transform: rotate(45deg); margin-right: 3mm; vertical-align: .5mm; }
+  .left .titles { left: 5mm; width: 210mm; top: 157mm; text-align: center; }
   .eyebrow { font-size: 3.4mm; letter-spacing: 1.6mm; color: var(--brass); }
   .left h1 { font-size: 15.5mm; line-height: 1; letter-spacing: .7mm; margin-top: 4mm; text-shadow: 0 .4mm 1.2mm rgba(10,2,3,.5); }
   .left .divider { margin-top: 6mm; }
@@ -95,6 +112,9 @@
     border: .3mm solid var(--brass); transform: rotate(45deg);
   }
 
+  .hallphoto { position: relative; height: 50mm; margin-top: 6mm; }
+  .row3 { position: relative; height: 33mm; margin-top: 4mm; }
+  .row3 .photo { top: 0; height: 33mm; }
   .strip { position: relative; height: 42mm; margin-top: 7mm; }
   .strip .ph { top: 0; height: 42mm; }
 
@@ -133,7 +153,7 @@
   <!-- ================= LEFT PAGE ================= -->
   <section class="page left">
     <img class="abs mandala" src="assets/mandala-brass.png" alt="">
-    <div class="ph hero"><span>Hero photo · auditorium from the back, stage lit, seats in view</span></div>
+    <div class="photo hero"><img src="photos/hero.jpg" alt=""><div class="topfade"></div><div class="fade"></div></div>
     <!-- fallback if no hero photo: <img class="abs stage" src="assets/stage.png" alt=""> -->
 
     <img class="abs bloom-l" src="assets/ink-bloom-b.png" alt="">
@@ -147,6 +167,16 @@
       <h1 class="sc">Saraswathi Hall</h1>
       <div class="divider"><i></i><b></b><i></i></div>
       <div class="rm tag">A new stage for performance, celebration &amp; gathering.</div>
+    </div>
+
+    <div class="abs idealfor">
+      <div class="sc h">Ideal for</div>
+      <div class="rm items">
+        <div>Music, dance &amp; theatre</div>
+        <div>Corporate meetings &amp; events</div>
+        <div>Exhibitions &amp; trade fairs</div>
+        <div>Family functions</div>
+      </div>
     </div>
 
     <div class="abs sc facts">250 seats<em>·</em>Air-conditioned<em>·</em>Dining hall<em>·</em>Open hall</div>
@@ -199,23 +229,13 @@
         <div>Additional open hall on the top floor</div>
       </div>
 
-      <div class="strip">
-        <div class="ph" style="left:0;width:53mm"><span>Stage / lighting</span></div>
-        <div class="ph" style="left:57.5mm;width:53mm"><span>Green room</span></div>
-        <div class="ph" style="left:115mm;width:53mm"><span>Dining hall</span></div>
+      <div class="hallphoto">
+        <div class="photo" style="left:0;top:0;width:168mm;height:50mm"><img src="photos/main-hall.jpg" alt=""><div class="cap">The main hall · acoustic panelling, sound &amp; light rig</div></div>
       </div>
-
-      <div class="lower">
-        <div class="ph plan"><span>Floor plan · from building diagram</span></div>
-        <div class="ideal">
-          <div class="sc h">Ideal for</div>
-          <ul class="rm">
-            <li>Music, dance &amp; theatre</li>
-            <li>Corporate meetings &amp; events</li>
-            <li>Exhibitions &amp; trade fairs</li>
-            <li>Family functions</li>
-          </ul>
-        </div>
+      <div class="row3">
+        <div class="photo" style="left:0;width:53mm"><img src="photos/dining-hall.jpg" alt=""><div class="cap">Dining hall</div></div>
+        <div class="photo" style="left:57.5mm;width:53mm"><img src="photos/kitchen.jpg" alt=""><div class="cap">Kitchen</div></div>
+        <div class="photo" style="left:115mm;width:53mm"><img src="photos/open-hall.jpg" alt=""><div class="cap">Open hall · top floor</div></div>
       </div>
     </div>
 
