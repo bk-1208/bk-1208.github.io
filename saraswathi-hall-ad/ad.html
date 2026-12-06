@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Saraswathi Hall – 2-page spread (draft 6)</title>
+<title>Saraswathi Hall – 2-page spread (draft 7)</title>
 <style>
   /* ---------- Print geometry ----------
      Trim per page : 210 x 280 mm   (spread 420 x 280)
@@ -55,9 +55,9 @@
   .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .photo::after { content: ""; position: absolute; inset: 1.6mm; border: .25mm solid rgba(220,181,120,.75); pointer-events: none; }
   .photo .cap {
-    position: absolute; left: 0; right: 0; bottom: 0; padding: 6mm 3.5mm 3mm;
+    position: absolute; left: 0; right: 0; bottom: 0; padding: 9mm 4.5mm 3.6mm;
     background: linear-gradient(to top, rgba(20,6,7,.85), rgba(20,6,7,0));
-    font-family: "Marcellus SC"; font-size: 2.7mm; letter-spacing: .7mm; color: var(--ivory);
+    font-family: "Marcellus SC"; font-size: 4.2mm; letter-spacing: .3mm; color: var(--ivory);
   }
 
   /* little rule — dot — rule divider borrowed from the Shivanjali frame */
@@ -68,34 +68,34 @@
 
   /* ---------- LEFT PAGE : the photo page ---------- */
   /* hero runs to the top, left and fold edges; the title sits on the photo */
-  .left .hero { left: 0; top: 0; width: 215mm; height: 170mm; box-shadow: none; }
+  .left .hero { left: 0; top: 0; width: 215mm; height: 140mm; box-shadow: none; }
   .left .hero::after { display: none; }
   .left .hero .lift { position: absolute; inset: 0; background: #241012; mix-blend-mode: lighten; }
   .left .hero .shade { position: absolute; inset: 0;
-    background: linear-gradient(to top, rgba(26,7,9,.92) 0, rgba(26,7,9,.6) 26%, rgba(26,7,9,0) 52%),
+    background: linear-gradient(to top, rgba(26,7,9,.9) 0, rgba(26,7,9,.72) 22%, rgba(26,7,9,.3) 42%, rgba(26,7,9,0) 56%),
       linear-gradient(to right, rgba(26,7,9,.75) 0, rgba(26,7,9,0) 16%, rgba(26,7,9,0) 86%, rgba(26,7,9,.7) 100%),
       linear-gradient(to bottom, rgba(26,7,9,.45) 0, rgba(26,7,9,0) 14%); }
   .left .hero .edge { position: absolute; left: 0; right: 0; bottom: 0; height: .6mm; background: var(--brass); }
-  .left .titles { left: 17mm; width: 186mm; top: 104mm; }
+  .left .titles { left: 17mm; width: 186mm; bottom: 156mm; }
   .left .headline { font-family: "Marcellus SC"; font-size: 12.5mm; line-height: 1.1; letter-spacing: .3mm;
     color: var(--ivory); text-shadow: 0 .5mm 2mm rgba(10,2,3,.7); }
   .left .presentline { display: flex; align-items: center; gap: 4mm; margin-top: 5mm; }
   .left .presentline i { display: block; width: 18mm; height: .35mm; background: var(--brass); }
-  .eyebrow { font-size: 3.6mm; letter-spacing: 1.6mm; color: var(--brass); }
+  .eyebrow { font-size: 4.6mm; letter-spacing: .7mm; color: var(--brass); }
   .left .name { font-family: "Marcellus SC"; font-size: 11mm; letter-spacing: 1.4mm; color: var(--brass);
     text-shadow: 0 .5mm 2mm rgba(10,2,3,.7); }
-  .left .grid { left: 17mm; top: 178mm; width: 186mm; }
-  .left .grid .main { position: relative; height: 58mm; }
-  .left .grid .row3 { position: relative; height: 36mm; margin-top: 4mm; }
-  .left .grid .row3 .photo { top: 0; height: 36mm; width: 59.33mm; }
+  .left .grid { left: 17mm; top: 148mm; width: 186mm; }
+  .left .grid .main { position: relative; height: 72mm; }
+  .left .grid .row3 { position: relative; height: 51mm; margin-top: 4mm; }
+  .left .grid .row3 .photo { top: 0; height: 51mm; width: 59.33mm; }
 
   /* ---------- RIGHT PAGE : the information page ---------- */
   .right .frame { left: 12mm; top: 13mm; width: 190mm; height: 264mm; }
   .right .inner { left: 25mm; top: 24mm; width: 164mm; }
   .right .crest { display: block; height: 22mm; margin: 0 auto 3mm; }
-  .right .kicker { font-size: 3.4mm; letter-spacing: 1.6mm; color: var(--brass); text-align: center; }
+  .right .kicker { font-size: 4.6mm; letter-spacing: .7mm; color: var(--brass); text-align: center; }
   .right .intro { font-size: 4.7mm; line-height: 1.6; text-align: center; margin: 4mm auto 0; width: 136mm; }
-  .sech { font-size: 3.4mm; letter-spacing: 1.5mm; color: var(--brass); text-align: center; margin-top: 8mm; }
+  .sech { font-size: 4.6mm; letter-spacing: .7mm; color: var(--brass); text-align: center; margin-top: 8mm; }
   .idealfor { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8mm; row-gap: 3mm; margin-top: 4mm; }
   .idealfor div { font-size: 5.2mm; line-height: 1.25; padding: 3.4mm 0; text-align: center;
     border: .25mm solid rgba(192,154,98,.55); background: rgba(30,8,10,.25); }
@@ -106,10 +106,12 @@
   .fig + .fig { border-left: .25mm solid rgba(240,230,212,.28); }
   .fig .n { font-size: 12.5mm; line-height: 1; }
   .fig .n small { font-size: 5mm; letter-spacing: .3mm; }
-  .fig .l { font-size: 2.9mm; letter-spacing: .8mm; color: var(--ivory-dim); margin-top: 2.5mm; }
+  .fig .n .w { font-size: 9mm; letter-spacing: .2mm; }
+  .fig .l { font-size: 3.9mm; letter-spacing: .35mm; color: var(--ivory-dim); margin-top: 2.5mm; }
 
   .facilities { display: grid; grid-template-columns: 1fr 1fr; column-gap: 7mm; margin-top: 2mm; }
   .facilities div { font-size: 3.9mm; line-height: 1.3; padding: 2.4mm 0 2.4mm 6mm; white-space: nowrap; border-bottom: .2mm solid rgba(240,230,212,.2); position: relative; }
+  .facilities div.tbc { color: #e0a15a; font-style: italic; }
   .facilities div::before {
     content: ""; position: absolute; left: .6mm; top: 3.4mm; width: 2.2mm; height: 2.2mm;
     border: .3mm solid var(--brass); transform: rotate(45deg);
@@ -119,12 +121,12 @@
   .footer .divider i { width: 66mm; opacity: .8; }
   .footer .row { display: flex; align-items: center; margin-top: 4mm; gap: 6mm; padding-right: 4mm; }
   .footer .name { font-size: 6mm; letter-spacing: .4mm; }
-  .footer .addr { font-size: 3.3mm; line-height: 1.5; color: var(--ivory-dim); margin-top: 1.2mm; }
-  .footer .contact { margin-left: auto; text-align: right; font-size: 3.6mm; line-height: 1.5; }
-  .footer .contact .h { font-size: 2.9mm; letter-spacing: .9mm; color: var(--brass); }
+  .footer .addr { font-size: 3.9mm; line-height: 1.5; color: var(--ivory-dim); margin-top: 1.2mm; }
+  .footer .contact { margin-left: auto; text-align: right; font-size: 4.1mm; line-height: 1.5; }
+  .footer .contact .h { font-size: 3.9mm; letter-spacing: .4mm; color: var(--brass); }
   .qr { flex: none; display: flex; flex-direction: column; align-items: center; gap: 1.4mm; }
-  .qr img { display: block; width: 24mm; height: 24mm; border-radius: 1.2mm; outline: .3mm solid var(--brass); outline-offset: .8mm; }
-  .qr span { font-size: 2.4mm; letter-spacing: .6mm; color: var(--brass); }
+  .qr img { display: block; width: 25mm; height: 25mm; }
+  .qr span { font-size: 3.6mm; letter-spacing: .4mm; color: var(--brass); }
 
   /* ---------- Guides (preview only: open with #guides) ---------- */
   .guides { display: none; position: absolute; inset: 0; pointer-events: none; z-index: 99; }
@@ -149,7 +151,7 @@
 
     <div class="abs grid">
       <div class="main">
-        <div class="photo" style="left:0;top:0;width:186mm;height:58mm"><img src="photos/main-hall.jpg" alt=""><div class="cap">The main hall · acoustic panelling, sound &amp; light rig</div></div>
+        <div class="photo" style="left:0;top:0;width:186mm;height:72mm"><img src="photos/main-hall.jpg" alt=""><div class="cap">The main hall · acoustic panelling, sound &amp; light rig</div></div>
       </div>
       <div class="row3">
         <div class="photo" style="left:0"><img src="photos/dining-hall.jpg" alt=""><div class="cap">Dining hall</div></div>
@@ -187,7 +189,7 @@
       <div class="figures">
         <div class="fig"><div class="sc n">250</div><div class="sc l">Movable seats</div></div>
         <div class="fig"><div class="sc n">38<small>×</small>20<small> ft</small></div><div class="sc l">Stage</div></div>
-        <div class="fig"><div class="sc n">3</div><div class="sc l">Halls under one roof</div></div>
+        <div class="fig"><div class="sc n">3 <span class="w">Halls</span></div><div class="sc l">Under one roof</div></div>
       </div>
 
       <div class="rm facilities">
@@ -199,8 +201,8 @@
         <div>Well-equipped kitchen with storerooms</div>
         <div>Full power generator backup</div>
         <div>Additional open hall on the top floor</div>
-        <div>Passenger lift</div>
-        <div>Separate service lift for equipment</div>
+        <div>Passenger &amp; separate service lifts</div>
+        <div class="tbc">[10th point – to confirm]</div>
       </div>
 
       <div class="sc sech">Ideal for</div>
