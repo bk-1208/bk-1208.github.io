@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Saraswathi Hall – 2-page spread (draft 8)</title>
+<title>Saraswathi Hall – 2-page spread (draft 9)</title>
 <style>
   /* ---------- Print geometry ----------
      Trim per page : 210 x 280 mm   (spread 420 x 280)
@@ -68,29 +68,29 @@
 
   /* ---------- LEFT PAGE : the photo page ---------- */
   /* hero runs to the top, left and fold edges; the title sits on the photo */
-  .left .hero { left: 0; top: 0; width: 215mm; height: 145mm; box-shadow: none; background: none;
-    -webkit-mask-image: linear-gradient(to bottom, #000 80%, transparent 100%); mask-image: linear-gradient(to bottom, #000 80%, transparent 100%); }
+  .left .hero { left: 0; top: 0; width: 215mm; height: 135mm; box-shadow: none; background: none;
+    -webkit-mask-image: linear-gradient(to bottom, #000 84%, transparent 100%); mask-image: linear-gradient(to bottom, #000 84%, transparent 100%); }
   .left .hero::after { display: none; }
   .left .hero .lift { position: absolute; inset: 0; background: #241012; mix-blend-mode: lighten; }
   .left .hero .shade { position: absolute; inset: 0;
     background: linear-gradient(to top, rgba(26,7,9,.9) 0, rgba(26,7,9,.72) 22%, rgba(26,7,9,.3) 42%, rgba(26,7,9,0) 56%),
       linear-gradient(to right, rgba(26,7,9,.75) 0, rgba(26,7,9,0) 16%, rgba(26,7,9,0) 86%, rgba(26,7,9,.7) 100%),
-      linear-gradient(to bottom, rgba(26,7,9,.45) 0, rgba(26,7,9,0) 14%); }
+      linear-gradient(to bottom, rgba(26,7,9,.35) 0, rgba(26,7,9,0) 12%); }
   .left .hero .edge { position: absolute; left: 0; right: 0; bottom: 0; height: .6mm; background: var(--brass); }
-  .left .titles { left: 17mm; width: 186mm; bottom: 163mm; }
+  .left .titles { left: 12mm; width: 196mm; bottom: 161mm; text-align: center; }
   .left .headline { font-family: "Marcellus SC"; font-size: 12.5mm; line-height: 1.1; letter-spacing: .3mm;
     color: var(--ivory); text-shadow: 0 .5mm 2mm rgba(10,2,3,.7); }
-  .left .presentline { display: flex; align-items: center; gap: 4mm; margin-top: 5mm; }
+  .left .presentline { display: flex; align-items: center; justify-content: center; gap: 4mm; margin-top: 5mm; }
   .left .presentline i { display: block; width: 18mm; height: .35mm; background: var(--brass); }
   .eyebrow { font-size: 4.6mm; letter-spacing: .7mm; color: var(--brass); }
   .left .name { font-family: "Marcellus SC"; font-size: 11mm; letter-spacing: 1.4mm; color: var(--brass);
     text-shadow: 0 .5mm 2mm rgba(10,2,3,.7); }
-  .left .grid { left: 17mm; top: 162mm; width: 186mm; }
-  .left .divider-orn { left: 37.5mm; top: 131.5mm; width: 140mm; }
+  .left .grid { left: 17mm; top: 156mm; width: 186mm; }
+  .left .divider-orn { left: 54mm; top: 129.5mm; width: 112mm; }
   .bgart { position: absolute; opacity: .16; pointer-events: none; }
-  .left .grid .main { position: relative; height: 64mm; }
-  .left .grid .row3 { position: relative; height: 45mm; margin-top: 4mm; }
-  .left .grid .row3 .photo { top: 0; height: 45mm; width: 59.33mm; }
+  .left .grid .main { position: relative; height: 68mm; }
+  .left .grid .row3 { position: relative; height: 47mm; margin-top: 4mm; }
+  .left .grid .row3 .photo { top: 0; height: 47mm; width: 59.33mm; }
 
   /* ---------- RIGHT PAGE : the information page ---------- */
   .right .frame { left: 12mm; top: 13mm; width: 190mm; height: 264mm; }
@@ -112,7 +112,7 @@
   .fig .n .w { font-size: 9mm; letter-spacing: .2mm; }
   .fig .l { font-size: 3.9mm; letter-spacing: .35mm; color: var(--ivory-dim); margin-top: 2.5mm; }
 
-  .facilities { display: grid; grid-template-columns: 1fr 1fr; column-gap: 7mm; margin-top: 2mm; }
+  .facilities { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(5, auto); grid-auto-flow: column; column-gap: 7mm; margin-top: 2mm; }
   .facilities div { font-size: 3.9mm; line-height: 1.3; padding: 2.4mm 0 2.4mm 6mm; white-space: nowrap; border-bottom: .2mm solid rgba(240,230,212,.2); position: relative; }
   .facilities div.tbc { color: #e0a15a; font-style: italic; }
   .facilities div::before {
@@ -152,13 +152,13 @@
     <img class="abs divider-orn" src="assets/divider-lotus-gold.png" alt="">
     <div class="abs titles">
       <div class="headline">A new stage for<br>dance, music &amp; theatre</div>
-      <div class="presentline"><span class="sc eyebrow">Presenting</span><i></i></div>
+      <div class="presentline"><i></i><span class="sc eyebrow">Presenting</span><i></i></div>
       <div class="name">Saraswathi Hall</div>
     </div>
 
     <div class="abs grid">
       <div class="main">
-        <div class="photo" style="left:0;top:0;width:186mm;height:64mm"><img src="photos/main-hall.jpg" alt=""><div class="cap">The main hall · acoustic panelling, sound &amp; light rig</div></div>
+        <div class="photo" style="left:0;top:0;width:186mm;height:68mm"><img src="photos/main-hall.jpg" alt=""><div class="cap">The main hall · acoustic panelling, sound &amp; light rig</div></div>
       </div>
       <div class="row3">
         <div class="photo" style="left:0"><img src="photos/dining-hall.jpg" alt=""><div class="cap">Dining hall</div></div>
@@ -171,9 +171,8 @@
   <!-- ================= RIGHT PAGE ================= -->
   <section class="page right">
     <img class="bgart" src="assets/ref/lotus-closed-gold.svg" style="left:2mm;top:170mm;height:118mm;opacity:.13" alt="">
-    <img class="bgart" src="assets/ref/buds-cluster-gold.svg" style="left:160mm;top:-6mm;width:62mm;opacity:.16" alt="">
+    <img class="bgart" src="assets/ref/buds-cluster-gold.svg" style="left:162mm;top:-14mm;width:54mm;opacity:.17;transform:rotate(-124deg)" alt="">
     <img class="bgart" src="assets/ref/lotus-open-gold.svg" style="left:150mm;top:150mm;height:90mm;opacity:.09" alt="">
-    <img class="bgart" src="assets/ref/script-line-b-gold.svg" style="left:20mm;top:60mm;width:175mm;opacity:.08" alt="">
     <!-- frame with concave corners, after the Shivanjali logo frame -->
     <svg class="abs frame" viewBox="0 0 190 264" xmlns="http://www.w3.org/2000/svg">
       <path d="M14,0 H176 A14,14 0 0 0 190,14 V250 A14,14 0 0 0 176,264 H14 A14,14 0 0 0 0,250 V14 A14,14 0 0 0 14,0 Z"
@@ -205,15 +204,15 @@
 
       <div class="rm facilities">
         <div>Acoustic panelled hall</div>
-        <div>Two green rooms, either side of stage</div>
         <div>Fully air-conditioned auditorium</div>
-        <div>Air-conditioned dining hall floor</div>
         <div>Digital audio &amp; lighting consoles</div>
-        <div>Well-equipped kitchen with storerooms</div>
+        <div>Professional audio &amp; lighting engineers</div>
         <div>Full power generator backup</div>
+        <div>Two green rooms, either side of stage</div>
+        <div>Air-conditioned dining hall floor</div>
+        <div>Well-equipped kitchen with storerooms</div>
         <div>Additional open hall on the top floor</div>
-        <div>Passenger &amp; separate service lifts</div>
-        <div class="tbc">[10th point – to confirm]</div>
+        <div>Separate passenger &amp; service lifts</div>
       </div>
 
       <div class="sc sech">Ideal for</div>
