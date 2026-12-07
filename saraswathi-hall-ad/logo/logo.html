@@ -6,11 +6,12 @@
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { width: 127mm; height: 127mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   body.transparent .logo { background: none; }
-  .logo { width: 127mm; height: 127mm; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  .logo { width: 127mm; height: 127mm; display: flex; flex-direction: column; align-items: center; justify-content: center; padding-bottom: 2mm;
           background: url(../assets/wash-maroon.jpg) 38% 42% / 430mm 290mm no-repeat; }
-  .name { font-family: "Marcellus SC"; font-size: 10.4mm; letter-spacing: 1.1mm; color: #c09a62; line-height: 1; margin-left: 1mm; }
-  .orn { width: 100mm; margin-top: 3mm; display: block; }
+  .name { font-family: "Marcellus SC"; font-size: 16mm; letter-spacing: 1mm; color: #c09a62; line-height: 1.12; text-align: center; margin-left: 1mm; }
+  .hall { font-size: 16mm; letter-spacing: 2.4mm; }
+  .orn { width: 104mm; margin-top: 3.5mm; display: block; }
 </style></head>
-<body><div class="logo"><div class="name">Saraswathi Hall</div><img class="orn" src="../assets/divider-lotus-gold.png" alt=""></div>
+<body><div class="logo"><div class="name">Saraswathi<br><span class="hall">Hall</span></div><img class="orn" src="../assets/divider-lotus-gold.png" alt=""></div>
 <script>if (location.hash === "#transparent") document.body.classList.add("transparent");</script>
 </body></html>
