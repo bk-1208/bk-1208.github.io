@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Saraswathi Hall logo</title>
+<style>
+  @font-face { font-family: "Marcellus SC"; src: url(../fonts/marcellus-sc.woff2) format("woff2"); }
+  @page { size: 127mm 127mm; margin: 0; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 127mm; height: 127mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body.transparent .logo { background: none; }
+  .logo { width: 127mm; height: 127mm; display: flex; flex-direction: column; align-items: center; justify-content: center;
+          background: url(../assets/wash-maroon.jpg) 38% 42% / 430mm 290mm no-repeat; }
+  .name { font-family: "Marcellus SC"; font-size: 10.4mm; letter-spacing: 1.1mm; color: #c09a62; line-height: 1; margin-left: 1mm; }
+  .orn { width: 100mm; margin-top: 3mm; display: block; }
+</style></head>
+<body><div class="logo"><div class="name">Saraswathi Hall</div><img class="orn" src="../assets/divider-lotus-gold.png" alt=""></div>
+<script>if (location.hash === "#transparent") document.body.classList.add("transparent");</script>
+</body></html>
